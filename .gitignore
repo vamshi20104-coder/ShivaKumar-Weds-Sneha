@@ -13,3 +13,5 @@ ehthumbs_vista.db
 # Node / Logs
 node_modules
 *.log
+
+.vercel
