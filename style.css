@@ -502,6 +502,8 @@ footer {
   position: absolute;
   bottom: 140px;   /* ✅ push text to bottom */
   width: 100%;
+  box-sizing: border-box;
+  padding: 0 16px;
   z-index: 5;
   text-align: center;
   color: #5a3e1b;
